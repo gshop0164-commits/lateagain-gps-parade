@@ -9,7 +9,7 @@ import os
 
 EXCUSE = (
     "Sorry I'm late \u2014 my GPS rerouted me through a parade, a wedding, "
-    "and what I can only describe as a flash mob with excellent timing."
+    "and a flash mob that, frankly, had better choreography than my morning."
 )
 
 
